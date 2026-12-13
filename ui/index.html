@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'"
+    />
+    <title>Vault Desktop</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="catalog.js"></script>
+    <script defer src="strings-en.js"></script>
+    <script defer src="locale.js"></script>
+    <script defer src="strings-zh-TW.js"></script>
+    <script defer src="strings-ja.js"></script>
+    <script defer src="strings-ko.js"></script>
+    <script defer src="strings-es.js"></script>
+    <script defer src="menus.js"></script>
+    <link rel="stylesheet" href="cover.css" />
+    <script defer src="cover.js"></script>
+    <script defer src="provider-links.js"></script>
+    <script defer src="app.js"></script>
+    <script defer src="access.js"></script>
+  </head>
+  <body spellcheck="false">
+    <main id="app"></main>
+    <dialog id="dialog"></dialog>
+    <dialog id="access" aria-labelledby="gate-title"></dialog>
+    <output role="status" id="toast"></output>
+  </body>
+</html>

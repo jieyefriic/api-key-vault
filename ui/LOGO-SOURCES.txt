@@ -1,0 +1,57 @@
+Vault Desktop 0.1.5 additions
+https://github.com/simple-icons/simple-icons (CC0)
+Brand marks belong to their respective owners.
+
+Simple Icons 16.41.0
+tradingview, robinhood, bankofamerica, chase, goldmansachs, hsbc, barclays, deutschebank, revolut, brex, quickbooks, xero, sage, gusto, paychex, visa, mastercard, americanexpress, discover, braintree, klarna, mercadopago, cashapp, afterpay, paytm, payoneer, paysafe, razorpay, venmo, coinmarketcap, kucoin, okx, alchemy, chainlink, semanticscholar, pubmed, clarivate, scopus, elsevier, ieee, orcid, zotero, mendeley, zenodo, figshare, wolfram, wikipedia, wikidata, kaggle, stackexchange, stackoverflow, moodle, coursera, edx, udemy, googleclassroom, zhihu, googledocs, googleslides, googleforms, googlekeep, gitbook, box, evernote, coda, readthedocs, bookstack, wikidotjs, newyorktimes, theguardian, nasa, esri, looker, sap, zoho, zendesk, intercom, todoist, basecamp, webex, typeform, woocommerce, ebay, etsy, shopee, aliexpress, rakuten, ups, usps, fedex, dhl, sinaweibo, bilibili, line, kakao, naver
+
+Simple Icons 11.15.0
+microsoftonenote, microsoftsharepoint, tableau, powerbi, docusign, amazon, tencentqq
+
+Vault original monochrome identifiers (not official logos)
+bloomberg, lseg, factset, nasdaq, morningstar, fred, ibkr, schwab, oanda, alphavantage, twelvedata, polygonio, finnhub, wind, choice, ifind, tushare, futu, tigerbrokers, longbridge, plaid, airwallex, unionpay, kraken, coingecko, openalex, crossref, springernature, googlebooks, custom
+
+Vault Desktop 0.1.4 additions
+https://github.com/simple-icons/simple-icons (CC0)
+https://github.com/lobehub/lobe-icons (MIT)
+Lark wordmark from https://github.com/react-icons/react-icons/issues/947
+https://framerusercontent.com/images/yjUmyrg0qV5d2Glkjn9sDqzacY.svg
+Brand marks belong to their respective owners.
+
+Simple Icons 16.41.0
+modelscope, coze, dify, deepgram, deepl, kagi, here, maptiler, backblaze, fastly, akamai, ovh, cursor, replit, zapier, n8n, make, circleci, buildkite, codecov, ngrok, tailscale, neon, qdrant, neo4j, databricks, googlebigquery, auth0, clerk, okta, 1password, bitwarden, adyen, lemonsqueezy, paddle, applepay, googlepay, confluence, clickup, miro, googlecalendar, googlesheets, meta, facebook, instagram, whatsapp, tiktok, x, reddit, pinterest, hubspot, googleads, googleanalytics, steam, twitch, unity, epicgames, roblox, apple
+
+Lobe Icons 1.107.0
+aws, azure, tencentcloud, bedrock, vertexai, azureai, hunyuan, bailian, stepfun, iflytekcloud, baichuan, cerebras, deepinfra, baseten, sambanova, langsmith, langfuse, fal, runway, kling, jimeng, vidu, pixverse, hailuo, luma, stability, bfl, ideogram, recraft, krea, adobefirefly, assemblyai, exa, firecrawl, huaweicloud, qiniu
+
+Simple Icons 11.15.0
+heroku, slack, twilio, ibmcloud, oracle, microsoftteams, microsoftoutlook, microsoftonedrive, canva, linkedin, salesforce
+
+MIT License
+
+Copyright (c) 2023 LobeHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Earlier artwork
+The initial catalog includes legacy monochrome icons and adapted or
+generated brand identifiers (including Tripo, ElevenLabs and crates.io).
+These are for identifying providers. No affiliation or endorsement is implied.
+Not all legacy icons have individual provenance records. The software
+license does not grant rights to third-party marks or artwork.

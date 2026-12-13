@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vault Desktop"
+  short_description: "Find and use local credentials with Vault Desktop"
+  default_prompt: "Use $vault-desktop to run my project with its development API key without exposing the value."
